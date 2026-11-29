@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="de-CH" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nada Plavsic – Steuerspezialistin &amp; Kauffrau EFZ Treuhand</title>
+  <meta name="description" content="Bewerbungsportfolio von Nada Plavsic – Steuerspezialistin (SSK 1) & Kauffrau EFZ Treuhand mit rund zehn Jahren Berufserfahrung in Steuerverwaltung, Konzern und Treuhand." />
+
+  <!-- Google Fonts: Inter für eine klare, zeitlose Typografie -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Konfiguration: Edles Slate/Navy-Farbschema mit dezentem Akzent -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              50: '#f1f5f9',
+              100: '#e2e8f0',
+              200: '#cbd5e1',
+              300: '#94a3b8',
+              400: '#64748b',
+              500: '#475569',
+              600: '#334155',
+              700: '#1e293b',
+              800: '#162032',
+              900: '#0f172a',
+              950: '#090f1d',
+            },
+            accent: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Sanfte Scroll-Animationen & Tab-Übergänge -->
+  <style>
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .tab-panel {
+      transition: opacity 0.3s ease-in-out;
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 dark:bg-navy-950 dark:text-slate-100 font-sans antialiased selection:bg-accent-600 selection:text-white transition-colors duration-300">
+
+  <!-- ===================================================================== -->
+  <!-- 1. NAVIGATION (Fixiert, Glasmorphismus, Mobile-Menü & Dark/Light)     -->
+  <!-- ===================================================================== -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-white/80 dark:bg-navy-950/80 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 transition-colors duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+
+        <!-- Logo / Name mit NP-Badge -->
+        <a href="#profil" class="flex items-center gap-2.5 group focus:outline-none">
+          <span class="w-9 h-9 rounded-xl bg-navy-900 dark:bg-accent-600 text-white font-bold text-sm flex items-center justify-center shadow-sm group-hover:bg-accent-700 dark:group-hover:bg-accent-500 transition-colors">
+            NP
+          </span>
+          <span class="font-bold text-navy-900 dark:text-white tracking-tight text-base">
+            Nada Plavsic
+          </span>
+        </a>
+
+        <!-- Desktop-Navigation -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300" aria-label="Hauptnavigation">
+          <a href="#profil" class="hover:text-accent-600 dark:hover:text-accent-400 transition-colors">Profil</a>
+          <a href="#kompetenzen" class="hover:text-accent-600 dark:hover:text-accent-400 transition-colors">Kompetenzen</a>
+          <a href="#werdegang" class="hover:text-accent-600 dark:hover:text-accent-400 transition-colors">Werdegang</a>
+          <a href="#zeugnisse" class="hover:text-accent-600 dark:hover:text-accent-400 transition-colors">Zeugnisse</a>
+          <a href="#kontakt" class="hover:text-accent-600 dark:hover:text-accent-400 transition-colors">Kontakt</a>
+        </nav>
+
+        <!-- Rechte Aktionen: Dark/Light-Toggle & Mobile-Hamburger -->
+        <div class="flex items-center gap-1.5">
+          <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Farbschema wechseln"
+            class="p-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors focus:outline-none focus:ring-2 focus:ring-accent-500"
+          >
+            <!-- Sonne (im Dark Mode sichtbar) -->
+            <svg id="icon-sun" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+            </svg>
+            <!-- Mond (im Light Mode sichtbar) -->
+            <svg id="icon-moon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+            </svg>
+          </button>
+
+          <!-- Mobiler Menü-Button -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Menü öffnen"
+            aria-expanded="false"
+            class="md:hidden p-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors focus:outline-none focus:ring-2 focus:ring-accent-500"
+          >
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobiles Dropdown-Menü -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-navy-950 border-t border-slate-200 dark:border-slate-800 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+      <a href="#profil" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-800">Profil</a>
+      <a href="#kompetenzen" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-800">Kompetenzen</a>
+      <a href="#werdegang" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-800">Werdegang</a>
+      <a href="#zeugnisse" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-800">Zeugnisse</a>
+      <a href="#kontakt" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-800">Kontakt</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================== -->
+    <!-- 2. HERO-BEREICH (#profil)                                           -->
+    <!-- =================================================================== -->
+    <section id="profil" class="pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+        <!-- Linke Spalte: Vorstellung & Call-to-Actions -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Status-Badge -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-50 dark:bg-accent-900/30 border border-accent-200/80 dark:border-accent-800/60 text-accent-800 dark:text-accent-300 text-xs sm:text-sm font-medium">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
+            Verfügbar nach Vereinbarung &middot; Raum Zürich / Obersee / Zug
+          </div>
+
+          <!-- Name & Untertitel -->
+          <div class="space-y-2.5">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-navy-900 dark:text-white leading-tight">
+              Nada Plavsic
+            </h1>
+            <p class="text-xl sm:text-2xl font-semibold text-accent-700 dark:text-accent-400">
+              Steuerspezialistin &amp; Kauffrau EFZ Treuhand
+            </p>
+          </div>
+
+          <!-- Kurzprofil -->
+          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
+            Kauffrau EFZ Treuhand mit Weiterbildung zur Steuerspezialistin und rund zehn Jahren Berufserfahrung in der kommunalen und kantonalen Steuerverwaltung, in der Steuerabteilung eines Konzerns sowie im Treuhand. Ich verbinde fundiertes Steuerfachwissen mit einer genauen, selbständigen Arbeitsweise und Freude am Kontakt mit Steuerpflichtigen.
+          </p>
+
+          <!-- Zwei CTA-Buttons (keine Download-Buttons) -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#kontakt" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 dark:bg-accent-600 dark:hover:bg-accent-500 text-white font-medium text-sm sm:text-base shadow-sm hover:shadow transition-all">
+              Kontakt aufnehmen
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+
+            <a href="#werdegang" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white dark:bg-navy-900 border border-slate-300 dark:border-slate-700 hover:border-accent-500 dark:hover:border-accent-400 text-navy-900 dark:text-slate-100 font-medium text-sm sm:text-base transition-all">
+              Werdegang ansehen
+            </a>
+          </div>
+        </div>
+
+        <!-- Rechte Spalte: Stilvoll gerahmtes Bewerbungsfoto mit NP-Fallback -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div class="relative w-64 sm:w-72 lg:w-80 aspect-[3/4]">
+            <!-- Dekorativer Hintergrund-Akzent -->
+            <div class="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-navy-900/15 via-accent-500/15 to-transparent dark:from-accent-500/20 blur-lg"></div>
+
+            <!-- Bild-Container -->
+            <div class="relative w-full h-full rounded-3xl overflow-hidden border-2 border-white dark:border-slate-800 shadow-xl bg-gradient-to-br from-navy-900 to-navy-800 flex items-center justify-center">
+              <img
+                src="IMG-20261113-WA0023.jpg"
+                alt="Bewerbungsfoto Nada Plavsic"
+                onerror="this.style.display='none'; document.getElementById('np-photo-fallback').classList.remove('hidden');"
+                class="w-full h-full object-cover object-top"
+              />
+
+              <!-- Elegantes NP-Monogramm-Fallback, falls das Foto lokal noch nicht im Ordner liegt -->
+              <div id="np-photo-fallback" class="hidden w-full h-full flex flex-col items-center justify-center text-white p-6 text-center bg-gradient-to-br from-navy-900 via-navy-800 to-slate-900">
+                <div class="w-24 h-24 rounded-2xl border border-accent-400/40 bg-white/5 flex items-center justify-center shadow-inner mb-4">
+                  <span class="text-4xl font-extrabold tracking-tight text-white">NP</span>
+                </div>
+                <span class="text-base font-bold tracking-wide text-white">Nada Plavsic</span>
+                <span class="text-xs text-accent-300 mt-1">Steuerspezialistin &amp; Treuhand</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Kompakte Kennzahlen-Leiste (4 Karten) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 mt-14 sm:mt-16">
+        <div class="bg-white dark:bg-navy-900/80 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+          <p class="text-2xl font-extrabold text-navy-900 dark:text-white">~10 Jahre</p>
+          <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Berufserfahrung im Steuer- &amp; Treuhandwesen</p>
+        </div>
+        <div class="bg-white dark:bg-navy-900/80 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+          <p class="text-2xl font-extrabold text-accent-700 dark:text-accent-400">3 Welten</p>
+          <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Steuerverwaltung, Konzern &amp; Treuhand</p>
+        </div>
+        <div class="bg-white dark:bg-navy-900/80 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+          <p class="text-xl sm:text-2xl font-extrabold text-navy-900 dark:text-white leading-snug">SSK 1 &amp; Steuerspezialistin</p>
+          <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Fundierte Fachweiterbildungen</p>
+        </div>
+        <div class="bg-white dark:bg-navy-900/80 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+          <p class="text-2xl font-extrabold text-accent-700 dark:text-accent-400">4 Sprachen</p>
+          <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">DE &amp; SR (Muttersprache), FR (B1), EN (A2)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. KOMPETENZEN, EDV & SPRACHEN (#kompetenzen)                       -->
+    <!-- =================================================================== -->
+    <section id="kompetenzen" class="py-20 px-4 sm:px-6 lg:px-8 bg-white dark:bg-navy-900/50 border-y border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-6xl mx-auto space-y-10 reveal">
+
+        <div class="max-w-2xl space-y-2.5">
+          <p class="text-xs font-bold uppercase tracking-widest text-accent-700 dark:text-accent-400">Kompetenzen</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-navy-900 dark:text-white">
+            Fachwissen, Stärken &amp; Systeme
+          </h2>
+        </div>
+
+        <!-- Obere Reihe: Fachliche Kompetenzen & Persönliche Stärken -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Fachliche Kompetenzen -->
+          <div class="bg-slate-50 dark:bg-navy-900 rounded-2xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-800 space-y-5">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-accent-100 dark:bg-accent-900/40 text-accent-700 dark:text-accent-400 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-navy-900 dark:text-white">Fachliche Kompetenzen</h3>
+            </div>
+
+            <ul class="space-y-3 text-sm sm:text-base text-slate-600 dark:text-slate-300">
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-2 h-2 rounded-full bg-accent-600 shrink-0"></span>
+                <span>Veranlagung natürlicher Personen (Staats- und Gemeindesteuern, direkte Bundessteuer)</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-2 h-2 rounded-full bg-accent-600 shrink-0"></span>
+                <span>Verrechnungssteuer: Rückerstattung &amp; Prüfung von Wertschriftenverzeichnissen</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-2 h-2 rounded-full bg-accent-600 shrink-0"></span>
+                <span>Einsprache-, Rekurs- und Beschwerdeverfahren inkl. Abfassen von Rechtsschriften</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-2 h-2 rounded-full bg-accent-600 shrink-0"></span>
+                <span>Mehrwertsteuer und Unternehmenssteuern (national &amp; international)</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-2 h-2 rounded-full bg-accent-600 shrink-0"></span>
+                <span>Finanz- und Lohnbuchhaltung, Zwischen- und Jahresabschlüsse</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-2 h-2 rounded-full bg-accent-600 shrink-0"></span>
+                <span>Protokollführung und Projektmanagement (HERMES 5 Foundation)</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Persönliche Stärken -->
+          <div class="bg-slate-50 dark:bg-navy-900 rounded-2xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-800 space-y-5">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-accent-100 dark:bg-accent-900/40 text-accent-700 dark:text-accent-400 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-navy-900 dark:text-white">Persönliche Stärken</h3>
+            </div>
+
+            <ul class="space-y-3 text-sm sm:text-base text-slate-600 dark:text-slate-300">
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-2 h-2 rounded-full bg-accent-600 shrink-0"></span>
+                <span>Selbständige, effiziente und verantwortungsbewusste Arbeitsweise</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-2 h-2 rounded-full bg-accent-600 shrink-0"></span>
+                <span>Belastbar mit klaren Prioritäten auch bei hohem Arbeitsvolumen</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-2 h-2 rounded-full bg-accent-600 shrink-0"></span>
+                <span>Kundenorientiert und sicher im Auftritt am Schalter und am Telefon</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-2 h-2 rounded-full bg-accent-600 shrink-0"></span>
+                <span>Teamfähig, aufgeschlossen und rasche Integration in neue Teams</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-2 h-2 rounded-full bg-accent-600 shrink-0"></span>
+                <span>Rasche Auffassungsgabe, hohe Lernbereitschaft, zuverlässig und flexibel</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Untere Reihe: Software & Systeme sowie Sprachen -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Software & Systeme -->
+          <div class="bg-slate-50 dark:bg-navy-900 rounded-2xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-800 space-y-5">
+            <h3 class="text-lg font-bold text-navy-900 dark:text-white">Software &amp; Systeme</h3>
+            <div class="space-y-4 text-sm">
+              <div>
+                <div class="flex justify-between mb-1.5">
+                  <span class="font-medium text-navy-900 dark:text-white">MS Office</span>
+                  <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-accent-100 dark:bg-accent-900/40 text-accent-800 dark:text-accent-300">Sehr gut</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                  <div class="h-full bg-accent-600 rounded-full" style="width: 95%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between mb-1.5">
+                  <span class="font-medium text-navy-900 dark:text-white">Diverse Steuerprogramme</span>
+                  <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Gut</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                  <div class="h-full bg-accent-600 rounded-full" style="width: 82%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between mb-1.5">
+                  <span class="font-medium text-navy-900 dark:text-white">E-Banking</span>
+                  <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Gut</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                  <div class="h-full bg-accent-600 rounded-full" style="width: 82%"></div>
+                </div>
+              </div>
+
+              <div class="pt-2 flex flex-wrap gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white dark:bg-navy-950 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 font-medium">
+                  Abacus <span class="text-xs text-slate-500 dark:text-slate-400">· Anwenderin</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white dark:bg-navy-950 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 font-medium">
+                  SAP <span class="text-xs text-slate-500 dark:text-slate-400">· Anwenderin</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white dark:bg-navy-950 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 font-medium">
+                  Sage 50 <span class="text-xs text-slate-500 dark:text-slate-400">· Anwenderin</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sprachen -->
+          <div class="bg-slate-50 dark:bg-navy-900 rounded-2xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-800 space-y-5">
+            <h3 class="text-lg font-bold text-navy-900 dark:text-white">Sprachen</h3>
+            <div class="space-y-4 text-sm">
+              <div>
+                <div class="flex justify-between mb-1.5">
+                  <span class="font-medium text-navy-900 dark:text-white">Deutsch</span>
+                  <span class="text-xs font-semibold text-slate-600 dark:text-slate-400">Muttersprache</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                  <div class="h-full bg-navy-800 dark:bg-accent-500 rounded-full" style="width: 100%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between mb-1.5">
+                  <span class="font-medium text-navy-900 dark:text-white">Serbisch</span>
+                  <span class="text-xs font-semibold text-slate-600 dark:text-slate-400">Muttersprache</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                  <div class="h-full bg-navy-800 dark:bg-accent-500 rounded-full" style="width: 100%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between mb-1.5">
+                  <span class="font-medium text-navy-900 dark:text-white">Französisch</span>
+                  <span class="text-xs font-semibold text-slate-600 dark:text-slate-400">B1</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                  <div class="h-full bg-accent-600 rounded-full" style="width: 60%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between mb-1.5">
+                  <span class="font-medium text-navy-900 dark:text-white">Englisch</span>
+                  <span class="text-xs font-semibold text-slate-600 dark:text-slate-400">A2</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                  <div class="h-full bg-accent-600 rounded-full" style="width: 40%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. INTERAKTIVER WERDEGANG (#werdegang)                              -->
+    <!-- =================================================================== -->
+    <section id="werdegang" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+      <div class="space-y-10 reveal">
+
+        <!-- Titel & Tab-Umschalter -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+          <div class="space-y-2.5">
+            <p class="text-xs font-bold uppercase tracking-widest text-accent-700 dark:text-accent-400">Werdegang</p>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-navy-900 dark:text-white">
+              Berufserfahrung &amp; Bildung
+            </h2>
+          </div>
+
+          <div class="inline-flex p-1.5 rounded-2xl bg-slate-200/70 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 self-start sm:self-auto" role="tablist">
+            <button
+              id="tab-btn-erfahrung"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              onclick="switchTimelineTab('erfahrung')"
+              class="px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-navy-900 dark:bg-accent-600 text-white shadow-sm"
+            >
+              Berufserfahrung
+            </button>
+            <button
+              id="tab-btn-bildung"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              onclick="switchTimelineTab('bildung')"
+              class="px-5 py-2.5 rounded-xl text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-navy-900 dark:hover:text-white"
+            >
+              Aus- &amp; Weiterbildung
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 1: BERUFSERFAHRUNG -->
+        <div id="tab-panel-erfahrung" class="tab-panel relative border-l-2 border-slate-200 dark:border-slate-800 ml-3 sm:ml-4 space-y-7 pl-7 sm:pl-10">
+
+          <!-- 1) seit 01.2026 -->
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-accent-600 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <span class="inline-block text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-accent-50 dark:bg-accent-900/40 text-accent-800 dark:text-accent-300">
+                seit 01.2026
+              </span>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Standortbestimmung &amp; aktive Stellensuche</h3>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-1.5">Berufliche Neuorientierung, Bewerbungstraining</p>
+            </div>
+          </article>
+
+          <!-- 2) 04.2024 – 12.2025 -->
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-navy-800 dark:bg-accent-500 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">
+                  04.2024 – 12.2025
+                </span>
+                <span class="text-sm text-slate-500 dark:text-slate-400">Steueramt Uznach, 8730 Uznach</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Sachbearbeiterin Steuern (Veranlagung)</h3>
+              <ul class="mt-3 space-y-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc list-inside">
+                <li>Kontrolle und Erfassung von Steuererklärungen, Prüfung von Wertschriftenverzeichnissen</li>
+                <li>Veranlagung von unselbständig erwerbenden Steuerpflichtigen</li>
+                <li>Anpassung von vorläufigen Steuerrechnungen &amp; Mitarbeit bei der Registerführung</li>
+                <li>Schalterdienst, Auskunftserteilung und allgemeine Korrespondenz</li>
+                <li>Mitwirkung bei der Ausbildung von Lernenden</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 3) 12.2021 – 03.2024 -->
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <span class="inline-block text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">
+                12.2021 – 03.2024
+              </span>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Familienmanagerin</h3>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-1.5">Betreuung der beiden Kinder, Organisation des Familienhaushalts</p>
+            </div>
+          </article>
+
+          <!-- 4) 01.2018 – 11.2021 -->
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-navy-800 dark:bg-accent-500 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">
+                  01.2018 – 11.2021
+                </span>
+                <span class="text-sm text-slate-500 dark:text-slate-400">Kantonales Steueramt Zürich, 8090 Zürich</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Steuerkommissärin (Division Süd)</h3>
+              <ul class="mt-3 space-y-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc list-inside">
+                <li>Einschätzungen für Staats- und Gemeindesteuern sowie direkte Bundessteuer, Festsetzung Verrechnungssteuer-Rückerstattungen</li>
+                <li>Prüfung und Erledigung von Einsprachen, Vertretung des Staates in Rekurs- und Beschwerdeverfahren inkl. Abfassen von Rechtsschriften</li>
+                <li>Durchführung von Revisionsverfahren, Meldung von Nachsteuer-, Bussen- und Steuerbetrugsfällen</li>
+                <li>Steuerrechtsauskünfte, Rechtskraftbescheinigungen und fachliche Ansprechperson der zugeteilten Gemeinden</li>
+                <li>Bearbeitung von Sonderfällen und wirtschaftlich sehr bedeutenden Fällen</li>
+                <li>Mitwirkung bei divisionsinterner Weiterbildung sowie Beauftragte Social Media</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 5) 11.2015 – 07.2017 -->
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">
+                  11.2015 – 07.2017
+                </span>
+                <span class="text-sm text-slate-500 dark:text-slate-400">Siemens Schweiz AG, 8047 Zürich</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Sachbearbeiterin Steuern (Tax)</h3>
+              <ul class="mt-3 space-y-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc list-inside">
+                <li>Vorbereitung und Erstellung der Steuererklärungen für diverse Gesellschaften</li>
+                <li>Quartalsweise Mehrwertsteuerabrechnungen sowie monatliche Umsatzsteuererklärungen (DE, FR)</li>
+                <li>Rückerstattung Verrechnungssteuer, pauschale Steueranrechnung und Vorsteuerrückvergütung für diverse Länder</li>
+                <li>Monatliche Intrastatmeldungen (DE, HU), Ansässigkeits- und Freistellungsbescheinigungen</li>
+                <li>Fiskalvertretung für ausländische Gesellschaften, Bankgarantien und Spesenbearbeitung</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 6) 02.2015 – 07.2015 -->
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">
+                  02.2015 – 07.2015
+                </span>
+                <span class="text-sm text-slate-500 dark:text-slate-400">Gramoba AG, 6340 Baar</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Sachbearbeiterin Treuhand</h3>
+              <ul class="mt-3 space-y-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc list-inside">
+                <li>Führung von Finanz- und Lohnbuchhaltungen inkl. Abrechnungen (AHV/ALV, SUVA, BVG)</li>
+                <li>Mehrwertsteuerabrechnungen und Steuererklärungen für natürliche und juristische Personen</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 7) 07.2013 – 01.2015 -->
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">
+                  07.2013 – 01.2015
+                </span>
+                <span class="text-sm text-slate-500 dark:text-slate-400">CNC Casa Nova Consulting AG, 6330 Cham</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Sachbearbeiterin Treuhand</h3>
+              <ul class="mt-3 space-y-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc list-inside">
+                <li>Führung von Finanzbuchhaltungen, Steuererklärungen für juristische Personen, Einholung von Steuerrulings</li>
+                <li>Vorbereitung der Gründung in- und ausländischer Gesellschaften, Erstellung von Verträgen, Vollmachten und Urkunden</li>
+                <li>Einberufung von Generalversammlungen, Eröffnung von Bankkonten, Führung von Gesellschafterkonten</li>
+                <li>Kontakt mit Behörden betreffend Arbeits- und Aufenthaltsbewilligungen</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 8) 08.2012 – 06.2013 -->
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">
+                  08.2012 – 06.2013
+                </span>
+                <span class="text-sm text-slate-500 dark:text-slate-400">Treuhand von Flüe AG, 6301 Zug</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Kauffrau Treuhand</h3>
+              <ul class="mt-3 space-y-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc list-inside">
+                <li>Führung von Finanzbuchhaltungen (Abacus), Erstellung von Zwischen- und Jahresabschlüssen, Mithilfe bei Revisionen</li>
+                <li>Mehrwertsteuer-, Lohn- und AHV-Abrechnungen sowie Steuererklärungen für natürliche und juristische Personen</li>
+                <li>Zahlungsverkehr (E-Banking) und Betreuung des Sekretariats</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- TAB 2: AUS- & WEITERBILDUNG -->
+        <div id="tab-panel-bildung" class="tab-panel hidden relative border-l-2 border-slate-200 dark:border-slate-800 ml-3 sm:ml-4 space-y-7 pl-7 sm:pl-10">
+
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-accent-600 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <span class="inline-block text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-accent-50 dark:bg-accent-900/40 text-accent-800 dark:text-accent-300">
+                09.2018 – 03.2019
+              </span>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Ausbildungskurs SSK 1 (Schweizerische Steuerkonferenz)</h3>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-1">WKS KV Bildung, 3001 Bern</p>
+            </div>
+          </article>
+
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-navy-800 dark:bg-accent-500 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <span class="inline-block text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">
+                03.2017 – 01.2018
+              </span>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Weiterbildung Steuerspezialistin</h3>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-1">KV Zürich Business School, 8037 Zürich</p>
+            </div>
+          </article>
+
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <span class="inline-block text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">
+                08.2009 – 08.2012
+              </span>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Kauffrau EFZ Treuhand, E-Profil</h3>
+              <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-1">Treuhand von Flüe AG, Zug / Kaufmännisches Bildungszentrum Zug</p>
+            </div>
+          </article>
+
+          <article class="relative">
+            <span class="absolute -left-[37px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <span class="inline-block text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300">
+                Zertifikate &amp; Kurse
+              </span>
+              <h3 class="text-lg sm:text-xl font-bold text-navy-900 dark:text-white mt-3">Weiterführende Qualifikationen</h3>
+              <ul class="mt-3 space-y-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc list-inside">
+                <li><strong class="text-navy-900 dark:text-white">HERMES 5 Foundation (Projektmanagement)</strong> – BKI Project Management Consulting &amp; Training</li>
+                <li><strong class="text-navy-900 dark:text-white">Protokollführung</strong> – Protokolle klar, knapp und zweckmässig verfassen</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. STIMMEN AUS DEN ARBEITSZEUGNISSEN (#zeugnisse)                   -->
+    <!-- =================================================================== -->
+    <section id="zeugnisse" class="py-20 px-4 sm:px-6 lg:px-8 bg-white dark:bg-navy-900/50 border-y border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-6xl mx-auto space-y-10 reveal">
+
+        <div class="max-w-2xl space-y-2.5">
+          <p class="text-xs font-bold uppercase tracking-widest text-accent-700 dark:text-accent-400">Referenzen</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-navy-900 dark:text-white">
+            Stimmen aus den Arbeitszeugnissen
+          </h2>
+        </div>
+
+        <!-- 2x2 Grid auf Desktop -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- 1) Gemeinde Uznach -->
+          <blockquote class="bg-slate-50 dark:bg-navy-900 rounded-2xl p-6 sm:p-7 border border-slate-200/80 dark:border-slate-800 shadow-sm flex flex-col justify-between space-y-5">
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed italic">
+              «Frau Nada Plavsic arbeitete effizient, zuverlässig und verantwortungsbewusst. Die ihr anvertrauten und übertragenen Arbeiten erledigte sie in quantitativer als auch in qualitativer Hinsicht stets zu unserer vollen Zufriedenheit.»
+            </p>
+            <footer class="pt-4 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+              <span class="font-bold text-navy-900 dark:text-white text-sm">Gemeinde Uznach</span>
+              <span class="text-xs font-medium text-slate-500 dark:text-slate-400">2025</span>
+            </footer>
+          </blockquote>
+
+          <!-- 2) Kantonales Steueramt Zürich -->
+          <blockquote class="bg-slate-50 dark:bg-navy-900 rounded-2xl p-6 sm:p-7 border border-slate-200/80 dark:border-slate-800 shadow-sm flex flex-col justify-between space-y-5">
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed italic">
+              «Nada Plavsic erfüllte die Anforderungen und übertraf die quantitativen Vorgaben. Entscheidungen traf sie selbstständig und mit Sachverstand.»
+            </p>
+            <footer class="pt-4 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+              <span class="font-bold text-navy-900 dark:text-white text-sm">Kantonales Steueramt Zürich</span>
+              <span class="text-xs font-medium text-slate-500 dark:text-slate-400">2021</span>
+            </footer>
+          </blockquote>
+
+          <!-- 3) Siemens Schweiz AG -->
+          <blockquote class="bg-slate-50 dark:bg-navy-900 rounded-2xl p-6 sm:p-7 border border-slate-200/80 dark:border-slate-800 shadow-sm flex flex-col justify-between space-y-5">
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed italic">
+              «Ihre Leistungen übertreffen in jeder Hinsicht unsere Erwartungen. Mit ihrer ausgeprägten Auffassungsgabe plant und organisiert sie die Aufgaben systematisch und nach klaren Prioritäten.»
+            </p>
+            <footer class="pt-4 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+              <span class="font-bold text-navy-900 dark:text-white text-sm">Siemens Schweiz AG</span>
+              <span class="text-xs font-medium text-slate-500 dark:text-slate-400">2016</span>
+            </footer>
+          </blockquote>
+
+          <!-- 4) Gramoba AG -->
+          <blockquote class="bg-slate-50 dark:bg-navy-900 rounded-2xl p-6 sm:p-7 border border-slate-200/80 dark:border-slate-800 shadow-sm flex flex-col justify-between space-y-5">
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed italic">
+              «Sie verfügt über ein umfassendes und gutes Fachwissen. Die ihr übertragenen Arbeiten erledigte sie sehr effizient, zielstrebig und mit der nötigen Diskretion zu unserer vollsten Zufriedenheit.»
+            </p>
+            <footer class="pt-4 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+              <span class="font-bold text-navy-900 dark:text-white text-sm">Gramoba AG</span>
+              <span class="text-xs font-medium text-slate-500 dark:text-slate-400">2015</span>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. KONTAKT (#kontakt) – OHNE FORMULAR, OHNE DOWNLOADS               -->
+    <!-- =================================================================== -->
+    <section id="kontakt" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+      <div class="space-y-10 reveal">
+
+        <div class="max-w-2xl space-y-3">
+          <p class="text-xs font-bold uppercase tracking-widest text-accent-700 dark:text-accent-400">Kontakt</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-navy-900 dark:text-white">
+            Lassen Sie uns ins Gespräch kommen
+          </h2>
+          <p class="text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+            Ich freue mich auf Ihre Kontaktaufnahme. Vollständige Bewerbungsunterlagen (Lebenslauf und Arbeitszeugnisse) sende ich Ihnen auf Anfrage sehr gerne direkt per E-Mail zu.
+          </p>
+        </div>
+
+        <!-- 3 übersichtliche Kontaktkarten nebeneinander -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Karte 1: E-Mail -->
+          <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-accent-50 dark:bg-accent-900/40 text-accent-700 dark:text-accent-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">E-Mail</p>
+                <p class="text-base font-bold text-navy-900 dark:text-white mt-1 break-all">nada.plavsic@outlook.com</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              <a
+                href="mailto:nada.plavsic@outlook.com"
+                class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 dark:bg-accent-600 dark:hover:bg-accent-500 text-white text-xs font-semibold transition-colors"
+              >
+                E-Mail schreiben
+              </a>
+              <button
+                type="button"
+                onclick="copyEmail('nada.plavsic@outlook.com')"
+                class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-slate-100 dark:bg-navy-800 hover:bg-slate-200 dark:hover:bg-navy-700 text-slate-700 dark:text-slate-200 text-xs font-semibold transition-colors"
+              >
+                Kopieren
+              </button>
+            </div>
+          </div>
+
+          <!-- Karte 2: Telefon -->
+          <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-accent-50 dark:bg-accent-900/40 text-accent-700 dark:text-accent-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Telefon</p>
+                <a href="tel:+41787141532" class="inline-block text-base font-bold text-navy-900 dark:text-white hover:text-accent-600 dark:hover:text-accent-400 mt-1 transition-colors">
+                  078 714 15 32
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <a
+                href="tel:+41787141532"
+                class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-slate-100 dark:bg-navy-800 hover:bg-slate-200 dark:hover:bg-navy-700 text-slate-700 dark:text-slate-200 text-xs font-semibold transition-colors"
+              >
+                Direkt anrufen
+              </a>
+            </div>
+          </div>
+
+          <!-- Karte 3: Wohnort & Verfügbarkeit -->
+          <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-accent-50 dark:bg-accent-900/40 text-accent-700 dark:text-accent-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Wohnort &amp; Verfügbarkeit</p>
+                <p class="text-base font-bold text-navy-900 dark:text-white mt-1">8645 Jona SG, Schweiz</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-0.5">Verfügbar nach Vereinbarung</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 7. FOOTER                                                             -->
+  <!-- ===================================================================== -->
+  <footer class="py-8 px-4 sm:px-6 lg:px-8 border-t border-slate-200 dark:border-slate-800 text-sm text-slate-500 dark:text-slate-400">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>&copy; 2026 Nada Plavsic &middot; Bewerbungsportfolio</p>
+      <a href="#profil" class="inline-flex items-center gap-1.5 font-medium hover:text-accent-600 dark:hover:text-accent-400 transition-colors">
+        Nach oben &uarr;
+      </a>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- TOAST-BENACHRICHTIGUNG (für «Kopiert!»-Feedback)                      -->
+  <!-- ===================================================================== -->
+  <div
+    id="toast"
+    class="fixed bottom-5 right-5 z-50 hidden max-w-xs bg-navy-900 dark:bg-white text-white dark:text-navy-950 px-5 py-3 rounded-2xl shadow-xl text-sm font-medium flex items-center gap-2.5"
+    role="status"
+    aria-live="polite"
+  >
+    <span class="w-2 h-2 rounded-full bg-emerald-400 dark:bg-emerald-600 shrink-0"></span>
+    <span id="toast-message">Kopiert!</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: Dark/Light-Mode, Mobile-Menü, Tabs, Kopieren & Scroll     -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. Dark / Light Mode mit localStorage-Speicherung
+    const htmlEl = document.documentElement;
+    const iconSun = document.getElementById('icon-sun');
+    const iconMoon = document.getElementById('icon-moon');
+
+    function updateThemeIcons(isDark) {
+      iconSun.classList.toggle('hidden', !isDark);
+      iconMoon.classList.toggle('hidden', isDark);
+    }
+
+    try {
+      const savedTheme = localStorage.getItem('np-portfolio-theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isDark = savedTheme ? savedTheme === 'dark' : prefersDark;
+      if (isDark) htmlEl.classList.add('dark');
+      updateThemeIcons(isDark);
+    } catch (err) {
+      updateThemeIcons(false);
+    }
+
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const isDark = htmlEl.classList.toggle('dark');
+      updateThemeIcons(isDark);
+      try {
+        localStorage.setItem('np-portfolio-theme', isDark ? 'dark' : 'light');
+      } catch (err) {
+        // Ignorieren, falls localStorage eingeschränkt ist
+      }
+    });
+
+    // 2. Mobiles Hamburger-Menü
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+
+    function toggleMobileMenu(forceClose = false) {
+      const shouldHide = forceClose ? true : !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden', shouldHide);
+      menuIconOpen.classList.toggle('hidden', !shouldHide);
+      menuIconClose.classList.toggle('hidden', shouldHide);
+      mobileMenuBtn.setAttribute('aria-expanded', String(!shouldHide));
+    }
+
+    mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => toggleMobileMenu(true));
+    });
+
+    // 3. Interaktiver Werdegang: Tab-Umschalter mit sanftem Übergang
+    function switchTimelineTab(tabName) {
+      const isErfahrung = tabName === 'erfahrung';
+      const panelE = document.getElementById('tab-panel-erfahrung');
+      const panelB = document.getElementById('tab-panel-bildung');
+      const btnE = document.getElementById('tab-btn-erfahrung');
+      const btnB = document.getElementById('tab-btn-bildung');
+
+      const activeClasses = ['bg-navy-900', 'dark:bg-accent-600', 'text-white', 'shadow-sm'];
+      const inactiveClasses = ['text-slate-600', 'dark:text-slate-300', 'hover:text-navy-900', 'dark:hover:text-white'];
+
+      panelE.classList.toggle('hidden', !isErfahrung);
+      panelB.classList.toggle('hidden', isErfahrung);
+
+      btnE.setAttribute('aria-selected', String(isErfahrung));
+      btnB.setAttribute('aria-selected', String(!isErfahrung));
+
+      if (isErfahrung) {
+        btnE.classList.add(...activeClasses);
+        btnE.classList.remove(...inactiveClasses);
+        btnB.classList.remove(...activeClasses);
+        btnB.classList.add(...inactiveClasses);
+      } else {
+        btnB.classList.add(...activeClasses);
+        btnB.classList.remove(...inactiveClasses);
+        btnE.classList.remove(...activeClasses);
+        btnE.classList.add(...inactiveClasses);
+      }
+    }
+
+    // 4. E-Mail-Adresse kopieren + Toast-Feedback
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 3000);
+    }
+
+    function copyEmail(emailText) {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = emailText;
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast('Kopiert! (' + emailText + ')');
+      } catch (err) {
+        showToast(emailText);
+      }
+    }
+
+    // 5. Sanfte Scroll-Animationen (IntersectionObserver)
+    const revealElements = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      revealElements.forEach(el => observer.observe(el));
+    } else {
+      revealElements.forEach(el => el.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
